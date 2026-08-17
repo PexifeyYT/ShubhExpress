@@ -1,0 +1,29 @@
+{
+  "name": "shubhexpress",
+  "version": "1.0.0",
+  "description": "Shubh Express INC - West Coast Drayage & Intermodal",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PexifeyYT/ShubhExpress.git"
+  },
+  "keywords": [
+    "trucking",
+    "drayage",
+    "intermodal",
+    "logistics"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/PexifeyYT/ShubhExpress/issues"
+  },
+  "homepage": "https://github.com/PexifeyYT/ShubhExpress#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
